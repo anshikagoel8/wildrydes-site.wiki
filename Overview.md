@@ -6,6 +6,8 @@ Serverless applications do not require to be provisioned, scaled, and managed by
 Link of the website created and deployed : 
 [Wildrydes site](https://master.d2a6vp13qogpbk.amplifyapp.com/)
 
+Wildrydes site's working video : [https://youtu.be/Grod0a2lRcs](https://youtu.be/Grod0a2lRcs)
+
 
 # **AWS  services  used :**
 1. > AWS Lambda,
